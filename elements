@@ -1,2 +1,3 @@
 fix: renamed columns
 feat: added types table
+refactor: updated foreign keys
